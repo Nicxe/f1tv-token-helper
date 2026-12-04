@@ -33,8 +33,9 @@
     "vitest": "^5.1.1"
   },
   "overrides": {
-    "tar": "^7.5.10",
-    "cross-spawn": "^7.0.6",
-    "npm": "^11.21.3"
-  }
+    "cross-spawn": "^7.1.0"
+  },
+  "workspaces": [
+    ".github/npm-publish-disabled"
+  ]
 }
