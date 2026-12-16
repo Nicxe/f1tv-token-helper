@@ -14,20 +14,21 @@
     "lint": "eslint . && prettier --check ."
   },
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=26.13.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@nicxe/semantic-release-config": "^1.4.0",
-    "@semantic-release/commit-analyzer": "^13.0.1",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/github": "^12.0.11",
-    "@semantic-release/release-notes-generator": "^14.1.1",
+    "@nicxe/semantic-release-config": "^1.6.0",
+    "@semantic-release/commit-analyzer": "^14.0.0",
+    "@semantic-release/core": "^1.0.0",
+    "@semantic-release/exec": "^8.0.0",
+    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/release-notes-generator": "^15.0.1",
     "@types/chrome": "^0.3.7",
-    "conventional-changelog-conventionalcommits": "^9.3.0",
+    "conventional-changelog-conventionalcommits": "^10.4.1",
     "eslint": "^10.15.0",
     "prettier": "^3.10.1",
-    "semantic-release": "^25.0.9",
+    "semantic-release": "^26.0.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.73.0",
     "vitest": "^5.1.1"

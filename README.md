@@ -32,7 +32,7 @@ Public live timing continues to work without F1TV access and if the token later 
 
 Use this only when working on the extension locally or when you need to test a build that is not published in the Chrome Web Store.
 
-1. Install Node.js 22 or newer.
+1. Install Node.js 26.13.0 or newer. CI uses Node.js 26.15.0.
 2. Clone or unpack this repository locally.
 3. Install dependencies:
 
